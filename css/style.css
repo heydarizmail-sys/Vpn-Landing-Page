@@ -1,6 +1,84 @@
-
+@font-face {
+    font-family:'Vazir-Bold';
+    src: url(../assets/fonts/Vazir-Bold.woff) format(woff);
+}
+@font-face {
+    font-family:'Vazir-Light' ;
+    src: url(../assets/fonts/Vazir-Light.woff) format(woff);
+}
+@font-face {
+    font-family:'Vazir-Medium';
+    src: url(../assets/fonts/Vazir-Medium.woff) format(woff) ;
+}
+@font-face {
+    font-family:'Vazir-Thin' ;
+    src: url(../assets/fonts/Vazir-Thin.woff) format(woff) ;
+}
+@font-face {
+    font-family:Vazir ;
+    src: url(../assets/fonts/Vazir.woff) format(woff);
+}
+ #mobile-sidebar {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 80%;
+            height: 100%;
+            background: white;
+            box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+            transition: right 0.3s ease;
+            z-index: 1000;
+            padding: 2rem;
+            overflow-y: auto;
+        }
+        
+        #mobile-sidebar:target {
+            right: 0;
+        }
+        
+        .sidebar-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        #mobile-sidebar:target + .sidebar-overlay {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .close-sidebar {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            font-size: 1.5rem;
+            text-decoration: none;
+            color: #333;
+        }
 .icon{
     list-style-image: url(../assets/images/tick-circle.png);
     list-style-position: inside;
     
+    }
+    .vazir-bold{
+        font-family: Vazir-Bold;
+    }
+    .vazir-light{
+        font-family: Vazir-Light;
+    }
+    .vazir-medium{
+        font-family: Vazir-Medium;
+    }
+    .vazir-thin{
+        font-family: Vazir-Thin;
+    }
+    .vazir{
+        font-family: Vazir;
     }

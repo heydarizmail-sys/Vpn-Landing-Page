@@ -11,81 +11,119 @@
 <body>
     <div class="container mx-auto bg-white">
         <header>
-            <!-- navbar -->
-            <nav class="bg-white flex justify-around items-center py-6 mx-auto ">
-                <!-- vpn -->
-                <div class="flex w-1/12">
-                    <img src="assets/images/Standard Collection 27.svg" alt="لوگو">
-                    <p class=""> فیلتر شکن</p>
-                </div> 
-                <!-- menu-navbar -->
-                <ul class="hidden md:flex gap-8 text-gray-500">
-                    <li>
-                        <a class=" hover:text-gray-800">درباره ما</a>
-                    </li>
-                    <li>
-                         <a class=" hover:text-gray-800">امکانات</a>
-                    </li>
-                    <li>
-                        <a class=" hover:text-gray-800">قیمت ها</a>
-                    </li>
-                    <li>
-                        <a class=" hover:text-gray-800">نظرات</a>
-                    </li>
-                    <li>
-                        <a class=" hover:text-gray-800">راهنما</a>
-                    </li>
-                </ul>
-                <!-- sign up-in -->
-                <div class="hidden md:flex gap-2"> 
-                    <a class="hover:text-red-500" href="">ورود</a>
-                    <a class="text-red-500 border-2 border-red-500 rounded-2xl px-2 hover:bg-red-300/50 " href="">ثبت نام</a>
-                </div>
-                <!-- img-menu -->
-                <img class="md:hidden" src="assets/images/menu.svg" alt="منو">
+           <!-- navbar -->
+    <nav class="bg-white flex justify-around items-center py-6 mx-auto relative z-10">
+        <!-- vpn -->
+        <div class="flex w-1/12">
+            <img src="assets/images/Standard Collection 27.svg" alt="لوگو">
+            <p class="vazir"> فیلتر شکن</p>
+        </div> 
+        <!-- menu-navbar -->
+        <ul class="hidden md:flex gap-8 text-gray-500 vazir-light">
+            <li>
+                <a class=" hover:text-gray-800">درباره ما</a>
+            </li>
+            <li>
+                 <a class=" hover:text-gray-800">امکانات</a>
+            </li>
+            <li>
+                <a class=" hover:text-gray-800">قیمت ها</a>
+            </li>
+            <li>
+                <a class=" hover:text-gray-800">نظرات</a>
+            </li>
+            <li>
+                <a class=" hover:text-gray-800">راهنما</a>
+            </li>
+        </ul>
+        <!-- sign up-in -->
+        <div class="hidden md:flex gap-2 vazir"> 
+            <a class="hover:text-red-500" href="">ورود</a>
+            <a class="text-red-500 border-2 border-red-500 rounded-2xl px-2 hover:bg-red-300/50 " href="">ثبت نام</a>
+        </div>
+        <!-- img-menu -->
+        <a href="#mobile-sidebar" class="md:hidden">
+            <img src="assets/images/menu.svg" alt="منو">
+        </a>
+    </nav>
 
-            </nav>
+    <!--mobile-sidebar -->
+    <div id="mobile-sidebar">
+        <a href="#" class="close-sidebar">×</a>
+        
+        <!--logo -->
+        <div class="flex items-center mb-8">
+            <img src="assets/images/Standard Collection 27.svg" alt="لوگو" class="ml-2">
+            <p class="vazir text-lg">فیلتر شکن</p>
+        </div>
+        
+        <!-- menu-sidebar -->
+        <ul class="space-y-6 vazir-light text-gray-700 text-lg">
+            <li>
+                <a class="block py-2 hover:text-red-500">درباره ما</a>
+            </li>
+<li>
+                 <a class="block py-2 hover:text-red-500">امکانات</a>
+            </li>
+            <li>
+                <a class="block py-2 hover:text-red-500">قیمت ها</a>
+            </li>
+            <li>
+                <a class="block py-2 hover:text-red-500">نظرات</a>
+            </li>
+            <li>
+                <a class="block py-2 hover:text-red-500">راهنما</a>
+            </li>
+        </ul>
+        
+        <div class="mt-8 pt-6 border-t border-gray-200">
+            <div class="flex flex-col gap-4 vazir"> 
+                <a class="text-center hover:text-red-500 py-2" href="">ورود</a>
+                <a class="text-center text-red-500 border-2 border-red-500 rounded-2xl py-2 hover:bg-red-300/50 " href="">ثبت نام</a>
+            </div>
+        </div>
+    </div>
             <!-- header -->
             <div class="md:flex gap-2 justify-around bg-white ">
                 <!-- img-header -->
-                 <img class="md:w-md lg:w-xl " src="assets/images/Illustration 1.png" alt="">
+                 <img class="md:w-md lg:w-xl " src="assets/images/Illustration 1.png" alt="زندگی دیجیتال">
                  <!-- title -->
-                <div class="grid grid-rows-3 items-center">
-                    <p class="  lg:text-3xl ">همه چیز با فیلترشکن اسان میشود</p>
-                    <p class="text-sm text-gray-500 "> تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی دیجیتال شماست.<br>
+                <div class="flex flex-col gap-14 items-center justify-center md:items-start">
+                    <p class="  lg:text-3xl vazir-bold ">همه چیز با فیلترشکن اسان میشود</p>
+                    <p class="text-sm text-gray-500 vazir-medium "> تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی دیجیتال شماست.<br>
                          چه برای کار، تحصیل، ارتباط با عزیزان یا تماشای محتوای موردعلاقه‌تان،
                          <br> ما در کنار شما هستیم تا اینترنت را همانطور که باید، در اختیارتان قرار دهیم: آزاد، امن و سریع</p>
                     <button class=" text-xs w-28 h-12  lg:text-xl text-white bg-red-500 border-2 border-red-500 rounded-2xl mt-3  ">
-                        <a class="hover:text-red-300">شروع کنید</a>
+                        <a class="hover:text-red-300 vazir-medium">شروع کنید</a>
                     </button>
                 </div>
                 
             </div>
             <!-- box -->
-             <div class=" flex justify-center items-end py-14">
+             <div class=" flex justify-center items-end py-14 vazir-thin">
              <div class=" w-full lg:w-7/12 bg-white border-2 border-white rounded-lg shadow-2xl shadow-gray-400 flex gap-5 justify-center items-center ">
              <div class="flex gap-2 md:p-5 md:mx-10"> 
                 <div>
                 <p class="text-xs md:text-xl"> +50</p>
                 <p class="text-gray-400 text-xs md:text-lg">سرورها</p>
                 </div>
-                <img src="assets/images/Frame 11 (2).svg" alt="">
+                <img src="assets/images/Frame 11 (2).svg" alt="سرور">
              </div>
-             <img src="assets/images/Line 2 (1).svg" alt="">
+             <img src="assets/images/Line 2 (1).svg" alt="خط">
              <div class="flex gap-2 md:p-5 md:mx-10"> 
                 <div>
                 <p class="text-xs md:text-xl"> +30 </p>
                 <p class="text-gray-400 text-xs md:text-lg">مکان ها</p>
                 </div>
-                <img src="assets/images/Frame 11.svg" alt="">
+                <img src="assets/images/Frame 11.svg" alt="مکان">
              </div>
-             <img src="assets/images/Line 2 (1).svg" alt="">
+             <img src="assets/images/Line 2 (1).svg" alt="خط">
              <div class="flex gap-2 p-2 md:p-5 md:mx-10">
                 <div>
                 <p class="text-xs md:text-xl"> +90</p>
                 <p class="text-gray-400 text-xs md:text-lg">کاربرها</p>
                 </div>
-                <img src="assets/images/Frame 11 (1).svg" alt="">
+                <img src="assets/images/Frame 11 (1).svg" alt="کاربرها">
              </div>
              </div>
              </div>
@@ -93,12 +131,12 @@
         <main>
             <!--feature -->
             <div class="mx-auto flex flex-col gap-3 justify-center px-5  md:flex-row md:justify-around items-center">
-                <img class="md:w-md lg:w-lg" src="assets/images/Illustration 2 1.png" alt="">
+                <img class="md:w-md lg:w-lg" src="assets/images/Illustration 2 1.png" alt="ویژگی">
                 <div class="">
-                    <p class="text-lg">تعداد زیادی ویژگی در اختیار شماست</p>
-                    <p class="text-xs text-gray-400 mt-7"> تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی دیجیتال شماست.
+                    <p class="text-lg vazir-bold">تعداد زیادی ویژگی در اختیار شماست</p>
+                    <p class="text-xs text-gray-400 mt-7 vazir-light"> تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی دیجیتال شماست.
                          <br>چه برای کار، تحصیل، ارتباط با عزیزان یا تماشای محتوای موردعلاقه‌تان، ما در کنار شما هستیم</p>
-                         <ol class="icon leading-8 text-sm mt-8 ">
+                         <ol class="icon leading-8 text-sm mt-8 vazir-medium ">
                             <li class="">
                                 محافظت آنلاین قدرتمند
                             </li>
@@ -114,51 +152,51 @@
                          </ol>
                 </div>
             </div>
-            <!-- کارت -->
+            <!-- cart-->
             <div class=" flex items-center justify-center p-4">
          <div class="flex flex-col gap-10 ">
         <div class="text-center">
-            <p class="text-xl font-black">طرح مناسب خود را انتخاب کنید</p>
-            <p class="text-gray-500 text-xs pt-2">تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی دیجیتال شماست.<br> برای کار، تحصیل، ارتباط با عزیزان</p>
+            <p class="text-xl font-black vazir-bold">طرح مناسب خود را انتخاب کنید</p>
+            <p class="text-gray-500 text-xs pt-2 vazir-light">تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی دیجیتال شماست.<br> برای کار، تحصیل، ارتباط با عزیزان</p>
         </div>
         
         <div class="flex flex-col sm:flex-row justify-center gap-5">
-            <!-- طرح رایگان -->
+            <!-- free-->
             <div class="border-2 border-gray-300 rounded-2xl   flex flex-col gap-6 items-center p-5 mb-5 sm:mb-0 bg-white">
                 <img class="pt-2 w-20" src="assets/images/Premium 1.png" alt="طرح رایگان">
-                <p class="font-bold">رایگان</p>
-                <ol class="icon text-xs pr-4">
+                <p class="font-bold vazir-medium">رایگان</p>
+                <ol class="icon text-xs pr-4 vazir-light">
                     <li>ترافیک نامحدود</li>
                     <li>اتصال رمزگذاری شده          </li>
                     <li>بدون ثبت لاگ</li>
                 </ol>
-                <p class="mt-auto font-bold">رایگان</p>
-                <button class="bg-red-500 border-2 rounded-2xl text-white w-4/5 h-10 mt-2">انتخاب</button>
+                <p class="mt-auto font-bold vazir-medium">رایگان</p>
+                <button class="bg-red-500 border-2 rounded-2xl text-white w-4/5 h-10 mt-2 vazir-medium">انتخاب</button>
             </div>
             
-            <!-- طرح استاندارد -->
+            <!-- standard plan-->
             <div class="border-2 border-gray-300 rounded-2xl  flex flex-col gap-6 items-center p-5 mb-5 sm:mb-0 bg-white">
                 <img class="pt-2 w-20" src="assets/images/Premium 1.png" alt="طرح استاندارد">
-                <p class="font-bold">طرح استاندارد</p>
-                <ol class="icon text-xs pr-4">
+                <p class="font-bold vazir-medium">طرح استاندارد</p>
+                <ol class="icon text-xs pr-4 vazir-light">
                     <li>ترافیک نامحدود</li>
                     <li>اتصال رمزگذاری شده</li>
                     <li>بدون ثبت لاگ</li>
                     <li>روی همه دستگاه ها کار میکند</li>
                     <li>در هر مکان متصل شوید</li>
                 </ol>
-                <div class="flex items-baseline mt-auto">
+                <div class="flex items-baseline mt-auto vazir-medium">
                     <p class="text-gray-400 text-sm">ماه /</p>
                     <p class="font-bold mr-1"> $9</p>
                 </div>
-                <button class="bg-red-500 border-2 rounded-2xl text-white w-4/5 h-10 mt-2">انتخاب</button>
+                <button class="bg-red-500 border-2 rounded-2xl text-white w-4/5 h-10 mt-2 vazir-medium">انتخاب</button>
             </div>
             
-            <!-- طرح ویژه -->
+            <!-- premium plan-->
             <div class="border-2 border-gray-300 rounded-2xl flex flex-col gap-6 items-center p-5 bg-white">
                 <img class="pt-2 w-20" src="assets/images/Premium 1.png" alt="طرح ویژه">
-                <p class="font-bold">طرح ویژه</p>
-                <ol class="icon text-xs pr-4">
+                <p class="font-bold vazir-medium">طرح ویژه</p>
+                <ol class="icon text-xs pr-4 vazir-light">
                     <li>ترافیک نامحدود</li>
                     <li>اتصال رمزگذاری شده</li>
                     <li>بدون ثبت لاگ</li>
@@ -166,87 +204,87 @@
                     <li>در هر مکان متصل شوید</li>
                     <li>امکانات جدید دریافت کنید</li>
                 </ol>
-                <div class="flex items-baseline mt-auto">
+                <div class="flex items-baseline mt-auto vazir-medium">
                     <p class="text-gray-400 text-sm">ماه /</p>
                     <p class="font-bold mr-1"> $12</p>
                 </div>
-                <button class="bg-red-500 border-2 rounded-2xl text-white w-4/5 h-10 mt-2">انتخاب</button>
+                <button class="bg-red-500 border-2 rounded-2xl text-white w-4/5 h-10 mt-2 vazir-medium">انتخاب</button>
             </div>
         </div>
     </div>
 </div>
 <!-- global network -->
 <div class="text-center flex flex-col items-center justify-center gap-8 ">
-    <p class=" text-sm md:text-xl font-black mt-8">فیلترشکن یک شبکه جهانی گسترده<br> و فوق سریع</p>
-    <p class="text-gray-400 text-xs">تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی دیجیتال شماست. <br>چه برای کار، تحصیل، ارتباط با عزیزان </p>
+    <p class=" text-sm md:text-xl font-black mt-8 vazir-bold">فیلترشکن یک شبکه جهانی گسترده<br> و فوق سریع</p>
+    <p class="text-gray-400 text-xs vazir-light">تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی دیجیتال شماست. <br>چه برای کار، تحصیل، ارتباط با عزیزان </p>
     <img src="assets/images/Frame 56.png" alt="شبکه جهانی">
     <img src="assets/images/Sponsored 1.png" alt="شبکه ها">
 </div>
            <!-- customers -->
            <div class="flex-col "> 
             <div class="text-center">
-                <p class="text-lg font-black">مورد اعتماد هزاران مشتری<br> خوشحال</p>
-                <p class="text-xs text-gray-400">تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی دیجیتال شماست. <br>چه برای کار، تحصیل، ارتباط با عزیزان  </p>
+                <p class="text-lg font-black vazir-bold">مورد اعتماد هزاران مشتری<br> خوشحال</p>
+                <p class="text-xs text-gray-400 vazir">تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی دیجیتال شماست. <br>چه برای کار، تحصیل، ارتباط با عزیزان  </p>
             </div>
              <div class="flex items-center justify-center gap-5 m-10">
              <!-- brooklyn -->
             <div class=" flex-col gap-2 border-2 border-gray-400 rounded-2xl px-12 py-5">
-                 <div class="flex gap-6 ">
+                 <div class="flex gap-6">
                 <img src="assets/images/Ellipse 3.png" alt="بروکلین">
                 <div class="flex-col">
-                <p class="text-xs md:text-xl font-bold ">بروکلین سیمونز</p>
-                <div class=" flex gap-5 text-[0.6rem] md:gap-14 text-xs text-gray-400 ">
+                <p class="text-xs md:text-xl font-bold vazir-light ">بروکلین سیمونز</p>
+                <div class=" flex gap-5 text-[0.6rem] md:gap-14 lg:text-xs text-gray-400 ">
                 <p>ورشو,لهستان</p>
                 <p> ⭐ 4.5</p>
                 </div>
                 </div>
                 </div> 
-                <p class=" text-xs md:text-base text-gray-400">وای... واقعاً از استفاده از این فیلترشکن <br>خیلی خوشحالم. حتی از انتظاراتم هم <br> بهتر بود و تا الآن هیچ مشکلی نداشته. <br>فیلترشکن، همیشه بهترینه!</p>
+                <p class=" text-xs md:text-base text-gray-400 vazir-thin">وای... واقعاً از استفاده از این فیلترشکن <br>خیلی خوشحالم. حتی از انتظاراتم هم <br> بهتر بود و تا الآن هیچ مشکلی نداشته. <br>فیلترشکن، همیشه بهترینه!</p>
             </div>
             <!-- darlene -->
              <div class="hidden md:flex flex-col gap-2 border-2 border-gray-400 rounded-2xl px-12 py-5">
                  <div class="flex gap-6 ">
                 <img src="assets/images/Ellipse 3 (1).png" alt="درلین">
                 <div class="flex-col">
-                <p class="text-xl font-bold">درلین رابرتسون</p>
+                <p class="text-xl font-bold vazir-light">درلین رابرتسون</p>
                 <div class="flex gap-14 text-xs text-gray-400 ">
                 <p>ورشو,لهستان</p>
                 <p> ⭐ 4.5</p>
                 </div>
                 </div>
                 </div> 
-                <p class=" text-gray-400">وای... واقعاً از استفاده از این فیلترشکن <br>خیلی خوشحالم. حتی از انتظاراتم هم <br> بهتر بود و تا الآن هیچ مشکلی نداشته. <br>فیلترشکن، همیشه بهترینه!</p>
+                <p class=" text-gray-400 vazir-thin">وای... واقعاً از استفاده از این فیلترشکن <br>خیلی خوشحالم. حتی از انتظاراتم هم <br> بهتر بود و تا الآن هیچ مشکلی نداشته. <br>فیلترشکن، همیشه بهترینه!</p>
             </div>
             <!-- darrell -->
              <div class="hidden lg:flex flex-col gap-2 border-2 border-gray-400 rounded-2xl px-12 py-5">
                  <div class="flex gap-6 ">
                 <img src="assets/images/Ellipse 3 (2).png" alt="دارل">
                 <div class="flex-col">
-                <p class="text-xl font-bold">دارل استوارد</p>
+                <p class="text-xl font-bold vazir-light">دارل استوارد</p>
                 <div class="flex gap-14 text-xs text-gray-400 ">
                 <p>ورشو,لهستان</p>
                 <p> ⭐ 4.5</p>
                 </div>
                 </div>
                 </div> 
-                <p class=" text-gray-400">وای... واقعاً از استفاده از این فیلترشکن <br>خیلی خوشحالم. حتی از انتظاراتم هم <br> بهتر بود و تا الآن هیچ مشکلی نداشته. <br>فیلترشکن، همیشه بهترینه!</p>
+                <p class=" text-gray-400 vazir-thin">وای... واقعاً از استفاده از این فیلترشکن <br>خیلی خوشحالم. حتی از انتظاراتم هم <br> بهتر بود و تا الآن هیچ مشکلی نداشته. <br>فیلترشکن، همیشه بهترینه!</p>
             </div>
             </div>
             </div> 
              
              <div class="flex items-center justify-around ">
-            <img class="h-2/12 w-2/12 lg:h-1/12 lg:w-1/12 mb-4" src="assets/images/Frame 69.png" alt="">
-            <img class=" h-2/12 w-2/12 lg:w-1/12 lg:h-1/12" src="assets/images/Frame 68.png" alt="">
+            <img class="h-2/12 w-2/12 lg:h-1/12 lg:w-1/12 mb-4" src="assets/images/Frame 69.png" alt="ادامه">
+            <img class=" h-2/12 w-2/12 lg:w-1/12 lg:h-1/12" src="assets/images/Frame 68.png" alt="بقیه">
             </div>
             <!-- subscribe -->
             <div class="flex justify-center items-center w-full px-4 relative mt-20 ">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-6 bg-white rounded-lg shadow-2xl shadow-gray-400 w-full lg:w-8/12 px-6 py-5 absolute top-0.1">
             <div class="text-center md:text-right">
-                <p class="text-lg font-medium">همین حالا اشتراک بگیرید<br> و از امکانات ویژه بهرمند شوید</p>
-                <p class="text-xs text-gray-500 mt-1">تنها یک فیلترشکن نیست</p>
+                <p class="text-lg font-medium vazir-bold">همین حالا اشتراک بگیرید<br> و از امکانات ویژه بهرمند شوید</p>
+                <p class="text-xs text-gray-500 mt-1 vazir-light">تنها یک فیلترشکن نیست</p>
             </div>
             <button class="border-2 border-red-500 rounded-xl bg-red-500 text-white py-2 px-4 md:py-1 md:px-4 hover:bg-red-600 ">
-                <a href="#" class="text-white no-underline">اشتراک بگیرید</a>
+                <a href="#" class="text-white no-underline vazir-medium">اشتراک بگیرید</a>
             </button>
         </div>
     </div>
@@ -258,20 +296,20 @@
             <div class="flex flex-col-reverse items-center justify-center pt-14 bg-gray-100 py-6 md:flex-row md:justify-around mt-10">
             <div class=" flex flex-col items-center justify-center mt-7 gap-4 md:items-start">
              <div class="flex gap-2">
-                <img src="assets/images/Standard Collection 27.svg" alt="">
-                 <p>فیلترشکن</p>
+                <img src="assets/images/Standard Collection 27.svg" alt="فیلترشکن">
+                 <p class="vazir">فیلترشکن</p>
               </div>
-              <p class="text-xs text-gray-400">تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی<br> دیجیتال شماست. چه برای کار، تحصیل، ارتباط با عزیزان یا تماشای<br> محتوای موردعلاقه‌تان، ما در کنار شما هستیم </p>
+              <p class="text-xs text-gray-400 vazir-light">تنها یک فیلترشکن نیست؛ یک ابزار ضروری برای زندگی<br> دیجیتال شماست. چه برای کار، تحصیل، ارتباط با عزیزان یا تماشای<br> محتوای موردعلاقه‌تان، ما در کنار شما هستیم </p>
               <a class="flex" href="">
-                <img src="assets/images/Frame 11 (3).svg" alt="">
-                <img src="assets/images/Frame 75.svg" alt="">
-                <img src="assets/images/Frame 76.svg" alt="">
+                <img src="assets/images/Frame 11 (3).svg" alt="فیسبوک">
+                <img src="assets/images/Frame 75.svg" alt="واتساپ">
+                <img src="assets/images/Frame 76.svg" alt="یوتیوب">
               </a>
             </div>
             <div class="flex gap-5">
               <div>
-                <p>محصولات</p>
-                <a class="text-xs text-gray-400" href="">
+                <p class="vazir">محصولات</p>
+                <a class="text-xs text-gray-400 vazir-light" href="">
                     <p class="hover:text-xl">دانلود</p>
                     <p class="hover:text-xl">قیمت ها</p>
                     <p class="hover:text-xl">مکان ها</p>
@@ -281,8 +319,8 @@
                 </a>
               </div>
               <div>
-                <p>تماس با ما</p>
-                <a class="text-xs text-gray-400" href="">
+                <p class="vazir">تماس با ما</p>
+                <a class="text-xs text-gray-400 vazir-light" href="">
                     <p class="hover:text-xl">فیلترشکن</p>
                     <p class="hover:text-xl">سوالات متداول</p>
                     <p class="hover:text-xl">اموزش ها</p>
@@ -292,8 +330,8 @@
                 </a>
               </div>
               <div>
-                <p>کسب درامد</p>
-                <a class="text-xs text-gray-400" href="">
+                <p class="vazir">کسب درامد</p>
+                <a class="text-xs text-gray-400 vazir-light" href="">
                     <p class="hover:text-xl">همکاری با ما</p>
                     <p class="hover:text-xl">پورسانتی</p>
                 </a>
